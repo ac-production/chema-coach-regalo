@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Tu regalo · Chema Coach</title>
+<style>
+  :root {
+    --bg: #f6f5f2;
+    --card: #ffffff;
+    --text: #1d1d1f;
+    --muted: #5b5b61;
+    --accent: #0f766e;
+    --accent-soft: #e6f4f2;
+    --warn-bg: #fff7e6;
+    --warn-border: #f0c36d;
+    --border: #e4e2dc;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #121315;
+      --card: #1c1d20;
+      --text: #f2f2f3;
+      --muted: #a8a8ae;
+      --accent: #5eead4;
+      --accent-soft: #163733;
+      --warn-bg: #3a2e12;
+      --warn-border: #8a6a22;
+      --border: #2c2d31;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #121315;
+    --card: #1c1d20;
+    --text: #f2f2f3;
+    --muted: #a8a8ae;
+    --accent: #5eead4;
+    --accent-soft: #163733;
+    --warn-bg: #3a2e12;
+    --warn-border: #8a6a22;
+    --border: #2c2d31;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+  }
+  main {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 32px 16px 56px;
+  }
+  header { text-align: center; margin-bottom: 28px; }
+  .brand { color: var(--accent); font-weight: 700; letter-spacing: .04em; text-transform: uppercase; font-size: .85rem; }
+  h1 { font-size: 1.9rem; line-height: 1.2; margin: 8px 0 8px; }
+  .lead { color: var(--muted); margin: 0; }
+  h2 { font-size: 1.25rem; margin: 0 0 12px; }
+  section {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 22px 20px;
+    margin-bottom: 18px;
+  }
+  ul, ol { padding-left: 20px; margin: 8px 0 0; }
+  li { margin-bottom: 8px; }
+  .tag {
+    display: inline-block;
+    background: var(--accent-soft);
+    color: var(--accent);
+    border-radius: 999px;
+    padding: 2px 10px;
+    font-size: .8rem;
+    font-weight: 600;
+    margin-bottom: 6px;
+  }
+  .warn {
+    background: var(--warn-bg);
+    border: 1px solid var(--warn-border);
+    border-radius: 14px;
+    padding: 16px 18px;
+    margin-bottom: 18px;
+    font-size: .95rem;
+  }
+  table { width: 100%; border-collapse: collapse; font-size: .95rem; }
+  th, td { text-align: left; padding: 10px 8px; border-bottom: 1px solid var(--border); vertical-align: top; }
+  th { color: var(--muted); font-weight: 600; font-size: .85rem; text-transform: uppercase; letter-spacing: .03em; }
+  .cta {
+    text-align: center;
+    margin-top: 28px;
+  }
+  .cta a {
+    display: inline-block;
+    background: var(--accent);
+    color: #fff;
+    text-decoration: none;
+    font-weight: 700;
+    padding: 14px 22px;
+    border-radius: 12px;
+  }
+  .cta p { color: var(--muted); font-size: .9rem; margin: 12px 0 0; }
+  footer { text-align: center; color: var(--muted); font-size: .85rem; margin-top: 28px; }
+  @media (max-width: 480px) {
+    h1 { font-size: 1.6rem; }
+    th:nth-child(3), td:nth-child(3) { display: none; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="brand">Chema Coach</div>
+    <h1>Tu regalo: guía de suplementos y ejercicios</h1>
+    <p class="lead">Gracias por seguirme. Esto es para que entrenes con criterio, no con promesas.</p>
+  </header>
+
+  <div class="warn">
+    <strong>Antes de empezar:</strong> esta guía es informativa y no reemplaza la opinión de un médico, nutricionista o profesional de salud. Consulta antes de suplementar si tomas anticoagulantes o medicamentos para el corazón o la presión, si tienes alguna condición de salud, si estás embarazada o en lactancia, o si tienes menos de 18 años. Si notas palpitaciones, mareo o dolor en el pecho, deja de entrenar y busca atención médica.
+  </div>
+
+  <section>
+    <span class="tag">Parte 1</span>
+    <h2>Metabolismo y pérdida de grasa</h2>
+    <p>Lo que más mueve la aguja es el déficit calórico sostenido, la proteína, el sueño y la fuerza. Ningún suplemento compensa eso.</p>
+    <table>
+      <thead>
+        <tr><th>Suplemento</th><th>Para qué sirve</th><th>Nota</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Proteína en polvo</strong></td>
+          <td>Te ayuda a llegar a tu meta de proteína y a conservar músculo mientras bajas de peso.</td>
+          <td>Es un complemento de la comida, no un sustituto.</td>
+        </tr>
+        <tr>
+          <td><strong>Cafeína</strong></td>
+          <td>Puede mejorar el rendimiento en el entrenamiento y dar un leve aumento del gasto energético.</td>
+          <td>Empieza con una dosis baja (unos 100 mg) y evítala después de las 4 p. m.</td>
+        </tr>
+        <tr>
+          <td><strong>Vitamina D</strong></td>
+          <td>Solo si tu nivel está bajo, lo que tu médico puede confirmar con un análisis.</td>
+          <td>No la tomes “por si acaso” en dosis altas.</td>
+        </tr>
+        <tr>
+          <td><strong>Omega-3 (EPA y DHA)</strong></td>
+          <td>Ayuda a bajar los triglicéridos. Cuidado si tomas anticoagulantes.</td>
+          <td>El pescado azul (sardina, atún, salmón) unas 2 veces por semana es la mejor fuente.</td>
+        </tr>
+      </tbody>
+    </table>
+    <p><strong>Lo que no te recomiendo:</strong> “quemadores de grasa” y termogénicos con estimulantes mezclados (cafeína, sinefrina, yohimbina y similares). Pueden subir la presión y el pulso, y no tienen un efecto real que justifique el riesgo.</p>
+  </section>
+
+  <section>
+    <span class="tag">Parte 2</span>
+    <h2>Suplementos para ganar masa muscular</h2>
+    <table>
+      <thead>
+        <tr><th>Suplemento</th><th>Para qué sirve</th><th>Nota</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Creatina monohidratada</strong></td>
+          <td>Es el suplemento con más evidencia para fuerza y masa muscular.</td>
+          <td>3 a 5 g al día, todos los días. No hace falta fase de carga.</td>
+        </tr>
+        <tr>
+          <td><strong>Proteína en polvo</strong></td>
+          <td>Facilita llegar a tus gramos de proteína diarios.</td>
+          <td>Apunta a unos 1.6 a 2.2 g por kilo de peso al día, sobre todo de comida real.</td>
+        </tr>
+        <tr>
+          <td><strong>Vitamina D</strong></td>
+          <td>Solo si tienes deficiencia confirmada.</td>
+          <td>Consulta a tu médico.</td>
+        </tr>
+      </tbody>
+    </table>
+    <p><strong>Lo que no te recomiendo:</strong> esteroides, prohormonas o cualquier producto que “acelere” el músculo en semanas. Tienen riesgos graves y muchas veces contienen sustancias no declaradas.</p>
+  </section>
+
+  <section>
+    <span class="tag">Parte 3</span>
+    <h2>Ejercicios para ganar masa muscular</h2>
+    <p>Entrena 3 o 4 días por semana. Los ejercicios compuestos son la base, y la clave es <strong>aumentar poco a poco el peso o las repeticiones</strong> cada semana.</p>
+    <ol>
+      <li><strong>Sentadilla</strong> (goblet, barra o máquina): 3 series de 8 a 12 repeticiones.</li>
+      <li><strong>Peso muerto rumano</strong>: 3 series de 8 a 10.</li>
+      <li><strong>Press de banca</strong> (o flexiones con las manos elevadas): 3 series de 8 a 12.</li>
+      <li><strong>Jalón al pecho o dominadas asistidas</strong>: 3 series de 8 a 12.</li>
+      <li><strong>Remo con mancuerna o en polea</strong>: 3 series de 10 a 12.</li>
+      <li><strong>Press militar con mancuernas</strong>: 3 series de 8 a 12.</li>
+      <li><strong>Estocadas o búlgaras</strong>: 2 o 3 series de 8 a 10 por pierna.</li>
+      <li><strong>Plancha</strong>: 3 series de 30 a 45 segundos para el core.</li>
+    </ol>
+    <p>Descansa de 1 a 2 minutos entre series. Si puedes hacer una repetición más con buena técnica, ya es momento de subir la carga.</p>
+  </section>
+
+  <div class="cta">
+    <a href="https://www.instagram.com/chemacoach/">Volver a Instagram</a>
+    <p>Si tienes dudas, escríbeme por Instagram.</p>
+  </div>
+
+  <footer>© Chema Coach · Contenido informativo, sin venta de productos.</footer>
+</main>
+</body>
+</html>
